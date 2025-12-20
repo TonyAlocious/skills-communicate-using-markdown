@@ -1,0 +1,7 @@
+# This is a Header (1 hash)
+## header (2 hash)
+### header (3 hash)
+#### header (4 hash)
+##### header (5 hash)
+###### header (6 hash)
+####### NOT header (7 hash - normal text)
