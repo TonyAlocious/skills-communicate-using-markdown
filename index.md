@@ -5,3 +5,5 @@
 ##### header (5 hash)
 ###### header (6 hash)
 ####### NOT header (7 hash - normal text)
+<!--![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png) -->
+![Image of Chimpanzee Brain (from Wikipaedia)](https://upload.wikimedia.org/wikipedia/commons/1/14/Chimp_Brain_in_a_jar.jpg)
