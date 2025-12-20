@@ -14,4 +14,9 @@
 for _ in range(1):
   print("Hello World!")
 ```
+# Making a list
+- [x] Make a list
+- [ ] Learn GitHub
+- [ ] Upskill
+
 
